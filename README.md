@@ -1,8 +1,8 @@
 # 👋 你好，我是 Wike
 
-> 全栈开发者 | AI应用工程师 | 电商系统专家
+> 全栈开发者 | AI应用工程师 | 直播系统专家
 
-💼 **5年+开发经验** | 🎯 **专注：AI电商 / 图像处理 / 直播系统 / 自动化工具**
+💼 **5年+开发经验** | 🎯 **专注：AI电商 / 直播系统 / 图像处理 / 自动化工具**
 
 ---
 
@@ -14,17 +14,32 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
 
 ### 核心技术
-- **🤖 AI/LLM**: Gemini API, OpenAI SDK, AI图像生成
-- **🌐 全栈开发**: React 18, Node.js, Express, MongoDB
-- **📊 数据处理**: 数据采集, 可视化, 自动化脚本
-- **🛒 电商系统**: 完整的电商解决方案, 支付集成, 订单管理
+- **🤖 AI/LLM**: Gemini API, LangChain, Whisper, SenseVoice
+- **🌐 全栈开发**: React 18, Electron, Node.js, FastAPI
+- **📺 直播系统**: 弹幕抓取, 语音识别, AI分析, 实时互动
+- **🛒 电商系统**: 完整的电商解决方案, AI图像生成
 - **🤖 自动化工具**: Python脚本, 数据处理, 批量操作
 
 ---
 
 ## 🚀 核心项目
 
-### 1. 🛍️ 脑洞AI电商
+### 1. 🐱 提猫直播助手 · TalkingCat
+
+**AI驱动的抖音直播助手** | Electron + React + FastAPI + LangChain
+
+✅ 实时语音转写 - SenseVoice高精度识别
+✅ 弹幕互动 - WebSocket毫秒级响应
+✅ AI实时分析 - LangChain + Qwen智能话术
+✅ 直播复盘 - 自动生成分析报告
+
+**技术亮点**: Electron 38, FastAPI, SenseVoice, LangChain, 本地隐私保护
+
+**GitHub**: [timao-douyin-live-manager](https://github.com/Wike-CHI/timao-douyin-live-manager)
+
+---
+
+### 2. 🛍️ 脑洞AI电商
 
 **AI驱动的电商平台** | React + Node.js + MongoDB + Gemini AI
 
@@ -35,20 +50,7 @@
 
 **技术亮点**: Gemini 2.5 Flash Image集成, React 18, MongoDB
 
-**项目地址**: [Gitee](https://gitee.com/businsssksksss/naodongAI)
-
----
-
-### 2. 📰 聚星新闻
-
-**新闻聚合平台** | 全栈开发
-
-✅ 多源新闻聚合
-✅ 智能推荐算法
-✅ 用户个性化订阅
-✅ 实时更新推送
-
-**技术亮点**: 数据爬取, 推荐算法, 实时推送
+**Gitee**: [naodongAI](https://gitee.com/businsssksksss/naodongAI)
 
 ---
 
@@ -56,14 +58,26 @@
 
 **一键去除背景** | Tauri + React + FastAPI + Gemini
 
-✅ AI智能抠图
-✅ 白底图生成
-✅ 批量处理
-✅ 跨平台桌面应用
+✅ AI智能抠图 - 边缘处理自然
+✅ 白底图生成 - 商业级输出
+✅ 批量处理 - 高效处理多图
+✅ 跨平台 - Windows/macOS/Linux
 
 **技术亮点**: Tauri 2.0, Gemini 3 Pro Image, 高性能处理
 
 **GitHub**: [aiimage12334](https://github.com/Wike-CHI/aiimage12334)
+
+---
+
+### 4. 📰 聚星新闻
+
+**新闻聚合平台** | 全栈开发
+
+✅ 多源新闻聚合
+✅ 智能推荐算法
+✅ 用户个性化订阅
+
+**技术亮点**: 数据爬取, 推荐算法
 
 ---
 
@@ -73,11 +87,11 @@
 
 | 服务类型 | 报价范围 | 交付周期 |
 |---------|---------|---------|
+| **直播系统开发** | ¥10,000 - ¥50,000 | 14-30天 |
 | **AI电商平台** | ¥10,000 - ¥50,000 | 14-30天 |
 | **AI图像处理工具** | ¥3,000 - ¥15,000 | 5-14天 |
 | **自动化脚本开发** | ¥500 - ¥3,000 | 1-3天 |
 | **数据采集/爬虫** | ¥1,000 - ¥5,000 | 2-7天 |
-| **Web应用开发** | ¥5,000 - ¥20,000 | 7-21天 |
 
 ### 📦 服务流程
 
@@ -109,11 +123,11 @@
 
 ## 📜 客户评价
 
-> "AI电商平台功能完善，AI图像生成效果超出预期，技术支持也很及时。"
-> —— 某电商公司
+> "直播助手功能强大，AI分析准确，帮主播提升了互动效果。"
+> —— 某MCN机构
 
-> "自动化脚本效率很高，帮我们节省了大量人力成本。"
-> —— 某数据公司
+> "AI电商平台功能完善，AI图像生成效果超出预期。"
+> —— 某电商公司
 
 > "响应速度快，代码质量高，合作很愉快。"
 > —— 某创业公司
