@@ -1,143 +1,86 @@
-# 👋 你好，我是 Wike
+# Hi, I'm Wike (Wike-CHI) 👋
 
-> 全栈开发者 | AI应用工程师 | 直播系统专家
+**Full-Stack Developer · AI Application Engineer · Live Stream Systems Specialist**
 
-💼 **5年+开发经验** | 🎯 **专注：AI电商 / 直播系统 / 图像处理 / 自动化工具**
+> 5年+全栈开发经验，专注用AI解决直播电商、图像处理、自动化领域的真实业务问题。
 
 ---
 
-## 🛠️ 技术栈
+## 🧰 Tech Stack
 
-### 编程语言
 ![Python](https://img.shields.io/badge/Python-3.13-blue?logo=python)
-![JavaScript](https://img.shields.io/badge/Node.js-22-yellow?logo=node.js)
+![Node.js](https://img.shields.io/badge/Node.js-22-yellow?logo=node.js)
 ![TypeScript](https://img.shields.io/badge/TypeScript-5-blue?logo=typescript)
+![React](https://img.shields.io/badge/React-18-61DAFB?logo=react)
+![Electron](https://img.shields.io/badge/Electron-38-47848C?logo=electron)
+![FastAPI](https://img.shields.io/badge/FastAPI-0.115-009688?logo=fastapi)
+![Tauri](https://img.shields.io/badge/Tauri-2.0-FFC131?logo=tauri)
 
-### 核心技术
-- **🤖 AI/LLM**: Gemini API, LangChain, Whisper, SenseVoice
-- **🌐 全栈开发**: React 18, Electron, Node.js, FastAPI
-- **📺 直播系统**: 弹幕抓取, 语音识别, AI分析, 实时互动
-- **🛒 电商系统**: 完整的电商解决方案, AI图像生成
-- **🤖 自动化工具**: Python脚本, 数据处理, 批量操作
+**AI/LLM:** Gemini API · LangChain · Whisper · SenseVoice · Qwen
 
----
+**直播系统:** 弹幕抓取 · 语音识别 · AI话术分析 · 实时互动
 
-## 🚀 核心项目
-
-### 1. 🐱 提猫直播助手 · TalkingCat
-
-**AI驱动的抖音直播助手** | Electron + React + FastAPI + LangChain
-
-✅ 实时语音转写 - SenseVoice高精度识别
-✅ 弹幕互动 - WebSocket毫秒级响应
-✅ AI实时分析 - LangChain + Qwen智能话术
-✅ 直播复盘 - 自动生成分析报告
-
-**技术亮点**: Electron 38, FastAPI, SenseVoice, LangChain, 本地隐私保护
-
-**GitHub**: [timao-douyin-live-manager](https://github.com/Wike-CHI/timao-douyin-live-manager)
+**电商系统:** AI模特生成 · 虚拟试衣 · 场景更换 · 完整电商闭环
 
 ---
 
-### 2. 🛍️ 脑洞AI电商
+## 🚀 Featured Projects
 
-**AI驱动的电商平台** | React + Node.js + MongoDB + Gemini AI
+### [Timao - AI抖音直播助手](https://github.com/Wike-CHI/timao-douyin-live-manager)
 
-✅ AI模特生成 - 智能生成虚拟模特
-✅ 虚拟试衣 - 服装与模特智能合成
-✅ 场景更换 - 一键更换商品展示场景
-✅ 完整电商 - 前端+后台+API
+**一款基于 Electron + React + FastAPI + LangChain 的AI驱动抖音直播管理工具。**
 
-**技术亮点**: Gemini 2.5 Flash Image集成, React 18, MongoDB
+相比传统直播助手，Timao 的核心优势：
+- 🎙️ **SenseVoice 高精度语音转写** — 实时识别主播话术，准确率远超通用ASR
+- 💬 **WebSocket 毫秒级弹幕响应** — 真正的实时互动，非轮询方案
+- 🤖 **LangChain + Qwen 智能话术** — AI实时分析直播节奏，推送话术建议
+- 📊 **自动直播复盘报告** — 结束即出分析，无需人工整理
+- 🔒 **本地隐私保护** — 数据不上传云端，适合MCN和独立主播
 
-**Gitee**: [naodongAI](https://gitee.com/businsssksksss/naodongAI)
-
----
-
-### 3. 🎨 AI白底图生成器
-
-**一键去除背景** | Tauri + React + FastAPI + Gemini
-
-✅ AI智能抠图 - 边缘处理自然
-✅ 白底图生成 - 商业级输出
-✅ 批量处理 - 高效处理多图
-✅ 跨平台 - Windows/macOS/Linux
-
-**技术亮点**: Tauri 2.0, Gemini 3 Pro Image, 高性能处理
-
-**GitHub**: [aiimage12334](https://github.com/Wike-CHI/aiimage12334)
+`Electron 38` `FastAPI` `SenseVoice` `LangChain` `Qwen` `WebSocket`
 
 ---
 
-### 4. 📰 聚星新闻
+### [AI电商图像平台](https://gitee.com/businsssksksss/naodongAI)
 
-**新闻聚合平台** | 全栈开发
+**AI驱动的电商图像处理平台，基于 React + Node.js + MongoDB + Gemini AI 构建。**
 
-✅ 多源新闻聚合
-✅ 智能推荐算法
-✅ 用户个性化订阅
+核心能力：
+- 🧑‍🎨 AI模特生成 — 智能生成虚拟模特，降低拍摄成本
+- 👗 虚拟试衣 — 服装与模特智能合成，一键换装
+- 🖼️ 场景更换 — 商品展示场景随心切换
 
-**技术亮点**: 数据爬取, 推荐算法
-
----
-
-## 💼 服务项目
-
-### 🔥 热门服务
-
-| 服务类型 | 报价范围 | 交付周期 |
-|---------|---------|---------|
-| **直播系统开发** | ¥10,000 - ¥50,000 | 14-30天 |
-| **AI电商平台** | ¥10,000 - ¥50,000 | 14-30天 |
-| **AI图像处理工具** | ¥3,000 - ¥15,000 | 5-14天 |
-| **自动化脚本开发** | ¥500 - ¥3,000 | 1-3天 |
-| **数据采集/爬虫** | ¥1,000 - ¥5,000 | 2-7天 |
-
-### 📦 服务流程
-
-1. **需求沟通** → 了解具体需求和技术方案
-2. **报价确认** → 提供详细报价和开发周期
-3. **签订合同** → 明确双方权责
-4. **开发交付** → 定期同步进度，按时交付
-5. **售后支持** → 提供文档和一定期限的技术支持
+`React 18` `Gemini 2.5 Flash` `MongoDB` `Node.js`
 
 ---
 
-## 🌟 为什么选择我？
+### [AI Background Remover](https://github.com/Wike-CHI/aiimage12334)
 
-✅ **技术过硬** - 5年+开发经验，多个原创项目
-✅ **质量保证** - 代码规范，文档完善，可维护性强
-✅ **按时交付** - 严格遵守项目时间节点
-✅ **售后支持** - 提供技术文档和后续支持
-✅ **沟通顺畅** - 及时响应，进度透明
+**一键AI智能抠图工具，基于 Tauri 2.0 + Gemini 3 Pro Image 构建。**
 
----
+- ✅ AI智能抠图，边缘处理自然
+- ✅ 白底图生成，商业级输出
+- ✅ 批量处理，高效处理多图
+- ✅ 跨平台 — Windows / macOS / Linux
 
-## 📞 联系方式
+相比在线抠图工具：本地处理、无上传、批量操作、商业级白底图输出。
 
-- 📧 **邮箱**: 3132812664@qq.com
-- 💬 **QQ**: 3132812664
-- 🐙 **GitHub**: [Wike-CHI](https://github.com/Wike-CHI)
+`Tauri 2.0` `Gemini 3 Pro Image` `React`
 
 ---
 
-## 📜 客户评价
+## 📊 GitHub Stats
 
-> "直播助手功能强大，AI分析准确，帮主播提升了互动效果。"
-> —— 某MCN机构
-
-> "AI电商平台功能完善，AI图像生成效果超出预期。"
-> —— 某电商公司
-
-> "响应速度快，代码质量高，合作很愉快。"
-> —— 某创业公司
+![Wike's GitHub stats](https://github-readme-stats.vercel.app/api?username=Wike-CHI&show_icons=true&theme=github_dark&hide_border=true)
 
 ---
 
-<div align="center">
+## 📫 Contact
 
-**💡 有项目需求？随时联系我！**
+- 📧 [3132812664@qq.com](mailto:3132812664@qq.com)
+- 💬 QQ: 3132812664
+- 🐙 [GitHub](https://github.com/Wike-CHI)
 
-⭐ 如果我的项目对你有帮助，欢迎Star支持！
+---
 
-</div>
+⭐ If my projects help you, consider giving a star!
