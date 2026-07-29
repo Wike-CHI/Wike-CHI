@@ -1,0 +1,9 @@
+Use case: stylized-concept
+Asset type: right-side visual subject for a GitHub profile README hybrid hero
+Primary request: Create a premium isometric 3D illustration representing one engineer building real AI systems, with a compact workstation connected to four distinct modules: an agent workflow node graph, a live-stream audio waveform panel, a WordPress-style modular website block system, and an AI technical-history book/archive. These are one coherent engineering workspace, not separate floating stock icons.
+Scene/backdrop: deep midnight navy background #07111F that fades cleanly into the canvas; no horizon line
+Subject: one small gender-neutral engineer silhouette seated at a workstation, viewed three-quarter isometric; screens and modules are the main focus
+Style/medium: polished 3D editorial technology illustration, crisp geometry, subtle depth, restrained cinematic lighting
+Composition/framing: wide 16:9 crop; keep the entire illustration concentrated in the right 44 percent; leave the left 56 percent as clean empty dark background for SVG typography
+Lighting/mood: calm, credible, engineering-focused; cyan #35D6FF and warm amber #FFB454 accents; no neon overload
+Constraints: no readable text, no letters, no logos, no brand marks, no badges, no watermark; no exaggerated sci-fi city, no humanoid robot, no fake dashboards with text; preserve generous empty space on the left

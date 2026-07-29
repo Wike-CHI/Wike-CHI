@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="520" viewBox="0 0 1200 520" role="img" aria-labelledby="title desc">
+  <title id="title">Wike — AI Application Engineer</title>
+  <desc id="desc">A precise typographic layer for a hybrid GitHub profile hero.</desc>
+  <defs>
+    <linearGradient id="fade" x1="0" x2="1">
+      <stop offset="0" stop-color="#07111F" stop-opacity="0.98"/>
+      <stop offset="0.62" stop-color="#07111F" stop-opacity="0.72"/>
+      <stop offset="1" stop-color="#07111F" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect width="760" height="520" fill="url(#fade)"/>
+  <g transform="translate(64 62)" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', 'PingFang SC', sans-serif">
+    <rect width="218" height="34" rx="17" fill="#35D6FF" fill-opacity="0.12" stroke="#35D6FF" stroke-opacity="0.48"/>
+    <text x="18" y="23" fill="#8BE8FF" font-size="16" font-weight="650" letter-spacing="1.2">WENZHOU · CHINA</text>
+    <text y="112" fill="#F3F7FC" font-size="70" font-weight="760" letter-spacing="-2">Wike</text>
+    <text y="158" fill="#AFC2D8" font-size="25" font-weight="540">AI Application Engineer · Full-Stack Developer</text>
+    <rect y="194" width="72" height="4" rx="2" fill="#FFB454"/>
+    <text y="246" fill="#E7EEF7" font-size="30" font-weight="680">构建可落地的 AI 系统</text>
+    <text y="290" fill="#9FB1C6" font-size="20">Agent 工程 · WordPress 交付自动化</text>
+    <text y="323" fill="#9FB1C6" font-size="20">直播工具 · 企业知识工作流</text>
+    <g transform="translate(0 368)" font-family="ui-monospace, 'SFMono-Regular', Menlo, monospace" font-size="16">
+      <text fill="#647A92">FOCUS</text>
+      <text x="72" fill="#35D6FF">real systems</text>
+      <text x="198" fill="#647A92">/</text>
+      <text x="220" fill="#FFB454">verifiable delivery</text>
+    </g>
+  </g>
+</svg>
+
