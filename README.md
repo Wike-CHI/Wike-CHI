@@ -4,7 +4,6 @@
 
 <p align="center">
   <a href="https://terminalai.cn">TerminalAI.cn</a> ·
-  <a href="mailto:3132812664@qq.com">Email</a> ·
   <a href="https://github.com/Wike-CHI">GitHub</a>
 </p>
 
@@ -89,5 +88,4 @@
 欢迎交流 WordPress 企业站、AI 工作流 MVP、Agent / RAG 原型，以及 AI 辅助开发与工程治理。
 
 - Website: [terminalai.cn](https://terminalai.cn)
-- Email: [3132812664@qq.com](mailto:3132812664@qq.com)
 - GitHub: [@Wike-CHI](https://github.com/Wike-CHI)
